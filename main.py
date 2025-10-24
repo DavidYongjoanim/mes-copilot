@@ -34,7 +34,6 @@ app.add_middleware(LoggingMiddleware)
 # Add JWT middleware
 # app.add_middleware(JWTMiddleware)
 
-
 app.include_router(orders.router)
 app.include_router(work_results.router)
 # include data router
@@ -45,3 +44,5 @@ app.include_router(weather_router)
 @app.get("/")
 def read_root():
     return {"message": "MES Copilot API is running"}
+
+unused_var = 10
